@@ -8,4 +8,5 @@
 - 分類放資料夾，例如 `github/`、`iot/`、`python/`
 
 ## 目錄
+- [2026-12-20 AI 資訊](ai/2026-12-20-ai-news.md) — 2026-12-20
 - [GitHub 綠格子怎麼算](github/contribution-graph.md) — 2026-12-19
